@@ -3,7 +3,7 @@
 **Sāmwaad** is an iOS accessibility app that turns spoken conversation into live, speaker-identified captions with AI-generated summaries. Built for people with hearing impairments (ANSD — Auditory Neuropathy Spectrum Disorder).
 
 **Live site:** [samwaad-app.netlify.app](https://samwaad-app.netlify.app)  
-**TestFlight beta:** [testflight.apple.com/join/hyKHQQgu](https://testflight.apple.com/join/hyKHQQgu)
+**App Store:** [apps.apple.com/in/app/samwaad/id6842345457](https://apps.apple.com/in/app/samwaad/id6842345457)
 
 ---
 
@@ -11,7 +11,7 @@
 
 | Route | Description |
 |---|---|
-| `/` | Homepage — hero, feature teasers, team strip, TestFlight CTA |
+| `/` | Homepage — hero, feature teasers, team strip, App Store CTA |
 | `/team` | Team Sāmwaad — four members with photos and bios |
 | `/features` | Tabbed deep-dive into each core feature |
 | `/support` | Support & FAQ |
